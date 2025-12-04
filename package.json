@@ -6,12 +6,9 @@
   "type": "module",
   "scripts": {
     "dev:app": "tsx --env-file=.env --watch=./src/* ./src/app.ts",
-
     "docker": "docker compose -f ./docker/compose.yaml up -d",
     "docker:down": "docker compose -f ./docker/compose.yaml down",
-
     "dev": "npm run docker && npm run dev:app"
-
   },
   "keywords": [],
   "author": "",
@@ -30,15 +27,15 @@
     "express-validator": "^7.3.1",
     "passport": "^0.7.0",
     "passport-local": "^1.0.0",
-    "redis": "^5.10.0"
+    "prisma": "^6.19.0",
+    "redis": "^5.10.0",
+    "typescript": "^5.9.3"
   },
   "devDependencies": {
     "@tsconfig/node24": "^24.0.3",
     "@types/cookie-parser": "^1.4.10",
     "@types/express": "^5.0.5",
     "@types/express-session": "^1.18.2",
-    "@types/passport": "^1.0.17",
-    "prisma": "^6.19.0",
-    "typescript": "^5.9.3"
+    "@types/passport": "^1.0.17"
   }
 }
